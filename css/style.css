@@ -26,14 +26,23 @@ video {
 
 .reel-header {
     position: absolute;
-    align-items: center;
-    justify-content: space-between;
     top: 0;
     left: 0;
     right: 0;
+	display: flex;
+    justify-content: space-between;
+    align-items: center;
+	padding: 12px 1rem;
+	color:white;
+	font-family: 'TikTok Sans', sans-serif;
 
     /* Inserisci qui sotto 
     le tue regole, se necessario. */
+}
+
+.reel-header .header-texts{
+	display:flex;
+	gap:20px;
 }
 
 /* Footer */
