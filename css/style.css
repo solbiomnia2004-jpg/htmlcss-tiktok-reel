@@ -68,6 +68,21 @@ footer {
     /* Inserisci qui sotto 
     le tue regole, se necessario. */
 }
+.sidebar .sidebar-item {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	color: white;
+	font-size: 14px;
+	margin-bottom: 20px;
+}
+
+.sidebar .img{
+	width:50px;
+	height: 50px;
+	border-radius: 50%;
+	margin-bottom:12px;
+}
 
 /* ---------------------
 Regole per evidenziare i blocchi 
